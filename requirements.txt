@@ -1,0 +1,8 @@
+streamlit
+botorch
+gpytorch
+pandas
+openpyxl
+langchain
+langchain-google-genai
+langgraph
